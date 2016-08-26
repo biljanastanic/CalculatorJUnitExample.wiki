@@ -1,1 +1,0 @@
-Project contains examples of the unit testing
